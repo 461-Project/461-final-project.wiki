@@ -9,7 +9,7 @@
 **Project Features (User Management):** 
 1. A sign-in area where users can sign in by providing their user name, userid and
 password. If the user clicks on New User, display a pop-up that allows them to enter a
-new userid and password.\n
+new userid and password.
    * Connected to database with list of users and passwords with API
 2. An area where users can create new projects, by providing project name, description,
 and projectID.
