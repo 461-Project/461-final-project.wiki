@@ -2,7 +2,7 @@
 
 **Sprint Velocity:** 
 
-**Collaboration Tools:** 
+**Collaboration Tools:** Github, Discord 
 
-**Implementation Methodology:**
+**Implementation Methodology:** Github Issues
 
