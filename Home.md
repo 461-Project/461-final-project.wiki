@@ -192,7 +192,9 @@ User Stories:
 
 2.  As an ECE student doing group work, I want a way to know which hardware my teammates have checked out, so that I do not check out extra materials for my project.
 
-High Level Design:
+High-Level Design:
 
 ![img](https://picbed.erjiangao.com/img/Uc8TicZbYWvT4pIVUm4HB3hlVDmcbxV-yy74cBN44pbhPlOdgkfb-VcA2GCyf1XnK8Jfi2mepXqaqNeJo5En7aLWW0TW2hqA0OinqVTXO7u7v8oI59VpoLdxKznXuji6VdLXlF2jTbD9KaYjjNJ2cZk-20230205192333956.png)
 
+
+Page Design:
